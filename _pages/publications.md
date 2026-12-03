@@ -11,6 +11,14 @@ author_profile: true
 
 **Note**: * indicates the co-first authors, # indicates the corresponding authors.
 
+<span class='anchor' id='publications-2027'></span>
+## 2027
+
+<!-- Complete the author lists when supplied by the author. -->
+1. Reliability-Guided Metric Adaptation for Multi-View Density Peak Clustering. AAAI 2027, Main Technical Track (Accepted).
+2. VL2M: Multi-view Multi-label Learning Driven by View-Label Correlations. AAAI 2027, Main Technical Track (Accepted).
+3. Feature-Semantic Topology-Aware Contrastive Learning for Multi-view Clustering. AAAI 2027, Main Technical Track (Accepted).
+
 ## 2026
 
 <!-- Complete the author list when supplied by the author. -->
