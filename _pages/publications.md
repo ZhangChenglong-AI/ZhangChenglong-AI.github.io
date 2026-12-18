@@ -15,9 +15,10 @@ author_profile: true
 ## 2027
 
 <!-- Complete the author lists when supplied by the author. -->
-1. Reliability-Guided Metric Adaptation for Multi-View Density Peak Clustering. AAAI 2027, Main Technical Track (Accepted).
-2. VL2M: Multi-view Multi-label Learning Driven by View-Label Correlations. AAAI 2027, Main Technical Track (Accepted).
-3. Feature-Semantic Topology-Aware Contrastive Learning for Multi-view Clustering. AAAI 2027, Main Technical Track (Accepted).
+1. CORE: Coupled Representation and Cluster-Aware Topology for Scalable Multi-View Clustering. International Conference on Learning Representations (ICLR 2027, Accepted).
+2. Reliability-Guided Metric Adaptation for Multi-View Density Peak Clustering. AAAI 2027, Main Technical Track (Accepted).
+3. VL2M: Multi-view Multi-label Learning Driven by View-Label Correlations. AAAI 2027, Main Technical Track (Accepted).
+4. Feature-Semantic Topology-Aware Contrastive Learning for Multi-view Clustering. AAAI 2027, Main Technical Track (Accepted).
 
 ## 2026
 

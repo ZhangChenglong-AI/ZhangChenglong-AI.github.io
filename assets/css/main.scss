@@ -35,6 +35,7 @@
 @import "sidebar";
 
 @import "vendor/font-awesome/fontawesome";
+@import "vendor/font-awesome/regular";
 @import "vendor/font-awesome/solid";
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
@@ -412,6 +413,20 @@ h1:before, .anchor:before {
     color: white;
     background-color: #00369f;
     font-size: .8em;
+}
+
+.news-pinned {
+    position: relative;
+    list-style: none;
+
+    .fa-bookmark {
+        position: absolute;
+        right: 100%;
+        top: .5em;
+        margin-right: .6em;
+        font-size: .75em;
+        color: #224b8d;
+    }
 }
 
 .news-tag {

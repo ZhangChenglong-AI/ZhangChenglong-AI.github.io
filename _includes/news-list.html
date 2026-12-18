@@ -1,0 +1,15 @@
+<ul>
+{% for item in include.items %}
+  <li{% if item.pinned %} class="news-pinned"{% endif %}>
+    {% if item.pinned %}<i class="far fa-bookmark" role="img" aria-label="Pinned" title="Pinned"></i>{% endif %}
+    <em>{{ item.month }}</em>: {{ item.text }}
+    {% if item.papers %}
+    <ul id="{{ item.papers_id }}" class="news-paper-titles" hidden>
+      {% for title in item.papers %}
+      <li>{{ title | escape }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>

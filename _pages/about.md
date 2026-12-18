@@ -25,34 +25,25 @@ In 2022, I received the B.Sc. degree from China Jiliang University, Zhejiang, Ch
 
 
 To date, I have published more than 10 papers in machine learning and data mining <a href="https://scholar.google.com/citations?user=FecGLOEAAAAJ&hl=zh-CN"><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&amp;url={{ url | url_encode }}&amp;labelColor=f6f6f6&amp;color=9cf&amp;style=flat&amp;label=citations&amp;cacheSeconds=300" alt="Google Scholar citations"></a>,
-including NeurIPS, AAAI, IJCAI, ACM MM, TFS, TETCI, PR, Information Fusion, and Information Sciences. My current work includes collaborative research with [Chao Zhang](https://czhangnju.github.io/) on scalable multi-view learning and clustering.
+including NeurIPS, ICLR, AAAI, IJCAI, ACM MM, TFS, TETCI, PR, Information Fusion, and Information Sciences. My current work includes collaborative research with [Chao Zhang](https://czhangnju.github.io/) on scalable multi-view learning and clustering.
 
 <span class='anchor' id='recent-news'></span>
 # 🔥 Recent News
 
-- *Dec. 2026*: My master's thesis received the **Zhejiang Provincial Outstanding Master's Thesis Award (Academic Degree)**. Many thanks to my supervisor, Prof. Bingbing Jiang, for his guidance and support.
-- *Dec. 2026*: <button type="button" class="news-papers-toggle" aria-expanded="false" aria-controls="aaai-2027-papers">Three papers</button> have been accepted by AAAI 2027 <span class="news-tag news-tag--ccf">CCF-A</span>.
-  <ul id="aaai-2027-papers" class="news-paper-titles" hidden>
-    <li>Reliability-Guided Metric Adaptation for Multi-View Density Peak Clustering</li>
-    <li>VL2M: Multi-view Multi-label Learning Driven by View-Label Correlations</li>
-    <li>Feature-Semantic Topology-Aware Contrastive Learning for Multi-view Clustering</li>
-  </ul>
-- *Sep. 2026*: One paper, Resolution-Aware Structural Density Peak Clustering, has been accepted by NeurIPS 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.
-- *Jul. 2026*: One paper, Multi-view Feature Selection Method with Adaptive Projection Subspace Fusion, has been accepted by Pattern Recognition <span class="news-tag news-tag--sci">SCI Q1</span>.
-- *Jun. 2026*: One paper, Dual-Topology Learning with Adaptive Anchors for Multi-View Clustering, has been accepted by IJCAI 2026 <span class="news-tag news-tag--ccf">CCF-B</span>.
+{% assign pinned = site.data.news | where_exp: "item", "item.pinned == true" %}
+{% assign regular = site.data.news | where_exp: "item", "item.pinned != true" %}
+{% assign news = pinned | concat: regular %}
+{% assign recent = news | slice: 0, 5 %}
+{% assign older = news | slice: 5, news.size %}
 
+{% include news-list.html items=recent %}
+
+{% if older.size > 0 %}
 <details class="news-more">
   <summary><span class="news-more__closed">More News</span><span class="news-more__open">Hide News</span></summary>
-
-  <ul>
-    <li><em>Jan. 2026</em>: One paper, Self-Enhanced Density Clustering for High Dimension and Low Sample Size Data, has been accepted by ACM SIGKDD 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.</li>
-    <li><em>Sep. 2025</em>: One paper, Scalable Fuzzy Clustering with Collaborative Structure Learning and Preservation, has been published in IEEE Transactions on Fuzzy Systems <span class="news-tag news-tag--sci">SCI Q1</span>.</li>
-    <li><em>Feb. 2025</em>: One paper, Collaborative Similarity Fusion and Consistency Recovery for Incomplete Multi-view Clustering, has been accepted by AAAI 2025 <span class="news-tag news-tag--ccf">CCF-A</span>.</li>
-    <li><em>Oct. 2024</em>: One paper, Scalable Multi-view Unsupervised Feature Selection with Structure Learning and Fusion, has been accepted by ACM MM 2024 <span class="news-tag news-tag--ccf">CCF-A</span>.</li>
-    <li><em>Aug. 2024</em>: One paper, Efficient Multi-view Unsupervised Feature Selection with Adaptive Structure Learning and Inference, has been accepted by IJCAI 2024 <span class="news-tag news-tag--ccf">CCF-A</span>.</li>
-  </ul>
-
+  {% include news-list.html items=older %}
 </details>
+{% endif %}
 
 <span class='anchor' id='research-interests'></span>
 # 🔬 Research Interests
